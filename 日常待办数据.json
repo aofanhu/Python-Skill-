@@ -1,0 +1,96 @@
+{
+  "2026-05-18": {
+    "todos": [
+      {
+        "id": "fe0540d958",
+        "text": "完成每日待办小程序制作",
+        "completed": true,
+        "created_at": "2026-05-18T21:37:58.523700",
+        "order": 0,
+        "reminder": null,
+        "completed_at": "2026-05-18T23:24:05.155668"
+      },
+      {
+        "id": "cf45adbfa2",
+        "text": "学习ansys进行课程学习",
+        "completed": false,
+        "created_at": "2026-05-18T21:39:02.975208",
+        "order": 1,
+        "reminder": null
+      },
+      {
+        "id": "1bbed8260e",
+        "text": "进行ai使用研究利用deepseekV3来监控Claude code",
+        "completed": false,
+        "created_at": "2026-05-18T21:40:07.516433",
+        "order": 2,
+        "reminder": null
+      },
+      {
+        "id": "c54e627c5f",
+        "text": "进行UG建模",
+        "completed": true,
+        "created_at": "2026-05-18T21:40:22.442686",
+        "order": 3,
+        "reminder": null,
+        "completed_at": "2026-05-18T23:59:26.996541"
+      }
+    ]
+  },
+  "2026-06-01": {
+    "todos": [
+      {
+        "id": "nx",
+        "text": "New",
+        "completed": false,
+        "order": 0,
+        "reminder": null
+      }
+    ]
+  },
+  "2026-05-19": {
+    "todos": [
+      {
+        "id": "0b2c26e67e",
+        "text": "学习ansys进行课程学习",
+        "completed": false,
+        "created_at": "2026-05-19T00:00:58.899556",
+        "order": 0,
+        "reminder": null
+      },
+      {
+        "id": "dbb4dde3ed",
+        "text": "进行ai使用研究利用deepseekV3来监控Claude code",
+        "completed": false,
+        "created_at": "2026-05-19T00:00:58.900564",
+        "order": 1,
+        "reminder": null
+      },
+      {
+        "id": "9a1f158618",
+        "text": "学习UG三维建模",
+        "completed": false,
+        "created_at": "2026-05-19T18:39:38.232741",
+        "order": 2,
+        "reminder": null
+      },
+      {
+        "id": "48acb46d20",
+        "text": "添加skill",
+        "completed": false,
+        "created_at": "2026-05-19T18:39:57.566251",
+        "order": 3,
+        "reminder": null
+      }
+    ]
+  },
+  "2026-05-17": {
+    "todos": []
+  },
+  "2026-05-16": {
+    "todos": []
+  },
+  "2026-05-15": {
+    "todos": []
+  }
+}

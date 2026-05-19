@@ -1,0 +1,13 @@
+{
+  "theme": "light",
+  "always_on_top": true,
+  "opacity": 100,
+  "sound_enabled": false,
+  "unfinished_handling": "move",
+  "window_x": 657,
+  "window_y": 278,
+  "window_w": 360,
+  "window_h": 540,
+  "compact_mode": false,
+  "auto_start": false
+}
